@@ -1,0 +1,1 @@
+Demo project created for the user. The included SVG illustrations and source code are original assets for this project. Google Fonts (Inter) is loaded from fonts.googleapis.com when network access is available; local system fallbacks are configured.
